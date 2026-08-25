@@ -40,9 +40,9 @@ cached.
 ## What counts as success?
 
 The goal is a reproducible and scientifically honest comparison among a
-zero-anomaly baseline, a persistence forecast, and ridge regression. The ML
-model does not have to win. Discovering that a simple baseline is difficult to
-beat is a useful climate-forecasting result.
+zero-anomaly baseline, a persistence forecast, ridge regression, and random
+forest regression. The ML models do not have to win. Discovering that a simple
+baseline is difficult to beat is a useful climate-forecasting result.
 
 The notebook also shows informal warm/neutral/cool categories at +/-0.5 C.
 These are not official El Nino or La Nina declarations. NOAA's operational
@@ -62,10 +62,10 @@ atmosphere behavior are coupled.
 1. Learn ENSO and anomalies; download and visualize the data.
 2. Inspect autocorrelation and define the three-month target.
 3. Build lagged features and confirm their dates by hand.
-4. Compare baselines and choose ridge regularization on validation data.
-5. Open the test period once, diagnose errors, and write your conclusion.
-6. As an optional extension, compare a random forest without changing the test
-   period or the meaning of the target.
+4. Compare baselines and choose ridge and random forest settings on validation
+   data.
+5. Open the test period once and compare the linear and nonlinear models.
+6. Diagnose errors and write a cautious scientific conclusion.
 
 ## Data citation
 
